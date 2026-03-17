@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**jiwonojo/jiwonojo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Kyung Hee University
+💻 Software Convergence
 
-Here are some ideas to get you started:
+🛠 Tech Stack
+C++ C Python HTML5 CSS3 JavaScript Flutter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏆 Awards
+### **교외**
+
+- 제 2회 한국코드페어(구)정보올림피아드 공모 최우수 (과기정통부장관상)
+- 2023 BDA 데이터 분석·활용 공모전(CJ THE MARKET 데이터 모델링 고도화 부분) 최우수
+- 한국지식재산교육연구학회 “인공지능과 지식재산” 학회장상
+- 2025 창의혁신 DNA 산학협력 팀 프로젝트 금상
+- 2023 “BiG Data Hackathon” 대상” 수상 (2023.07.06 ~ 08)
+- 2023 “DX SPRINT “우수상” 수상(2023.07.17 ~ 28)
+- 2023 부산Dxcamp 2기 창업 유망팀(셀라고)
+- 2025 성균관대학교 컨소시엄 창의적 종합설계 경진대회
+- 2023 “인공지능과 지식재산” 춘계학술대회
+
+### **교내**
+
+- 경희대학교 소프트웨어융합대학 동아리 공모전 우수
+- 경희대학교 2025 창의적종합설계 교내 대회 우수
+- 경희대학교 2023 아이디어지식재산대회 공모전 대상
