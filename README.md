@@ -3,8 +3,6 @@
 🎓 Kyung Hee University
 💻 Software Convergence
 
-🛠 Tech Stack
-C++ C Python HTML5 CSS3 JavaScript Flutter
 
 🏆 Awards
 ### **교외**
